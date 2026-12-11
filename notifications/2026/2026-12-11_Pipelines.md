@@ -8,7 +8,8 @@ Upgrading the Pipelines operator (Tekton) from 1.22 to 1.24
 
 **When?**
 
-Tuesday December 8th at 10am Silver and Emerald
+Tuesday December 8th at 10am Emerald
+Tuesday December 8th at 6pm Silver 
 Wednesday December 9th at 10am Gold
 Thursday December 10th at 10am GoldDR
 
